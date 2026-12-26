@@ -1,0 +1,43 @@
+---
+canonical:
+  title: Ode to the Muse
+  author: Chen Min-hwa
+  translator: claude-sonnet-5.6
+  language: eng
+  text: |
+    When longing has deserted from the soul,
+    All things turn tasteless, hollow, no more whole.
+
+    What is life for? And what is it to live?
+    To chase a real that never has enough to give,
+    To seek what's but a rainbow's dream, and fugitive.
+
+    Youth dims to dusk; ideals, like mirage, dissolve.
+    And who can grasp the eternal in life's flight?
+
+    Only you, O Muse, only you.
+    How lofty your temple, how splendid to view!
+    To you I would offer all that is mine,
+    My love, true-hearted, and my life, at your shrine.
+original:
+  title: 繆斯頌
+  author: 陳敏華
+  isbn: "9571415235"
+  language: zho-Hant
+  rtl: true
+  vertical: true
+  text: |
+    當心靈中失去了憧憬
+    一切都變得乏味而空洞
+
+    人生何爲　何爲人生
+    是追踪永不能滿足的現實
+    是尋求只不過彩虹的夢
+
+    靑春在暗淡　理想已幻滅
+    有誰能抓住那生命的永恒
+
+    惟有你　繆斯啊
+    你的殿堂何其崇高而瑰麗
+    爲此我願奉獻所有的一切
+    那眞誠的愛與生命
